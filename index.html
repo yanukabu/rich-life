@@ -161,6 +161,18 @@
   .whois p { font-size: clamp(13px, 1.55vw, 16px); color: var(--text); line-height: 1.6; }
   .whois strong { color: var(--heading); }
 
+  .cover .dedication {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: 12px;
+    padding: 16px 22px;
+    max-width: 660px;
+    margin-bottom: 26px;
+  }
+  .cover .dedication p { font-size: clamp(14px, 1.7vw, 17px); color: var(--text); line-height: 1.55; font-style: italic; }
+  .cover .dedication .ded-sign { display: block; margin-top: 11px; font-size: 11px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; color: var(--accent); font-style: normal; }
+
   /* ── PIPELINE (the map) ── */
   .pipeline { display: flex; align-items: stretch; gap: 0; margin-top: 8px; flex-wrap: wrap; }
   .pipe-step {
@@ -250,6 +262,10 @@
 
   <!-- ═══ 1 · COVER ═══ -->
   <section class="slide cover active">
+    <div class="dedication">
+      <p>Agnes — this is about living the year on purpose and keeping the things that matter, which is exactly your idea of archiving your parents' memories.</p>
+      <span class="ded-sign">Swipe to begin →</span>
+    </div>
     <div class="eyebrow">A Year-Planning System</div>
     <h1>How to Enter the Year <em>on Purpose</em></h1>
     <p class="sub">The complete method Jesse Itzler uses to design a year worth remembering — explained from scratch.</p>
